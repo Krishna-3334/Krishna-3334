@@ -1,27 +1,34 @@
-# Hi, I'm Krishna Kaushik 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" alt="Krishna Kaushik, AI/ML engineer. I train models and ship them as working web apps." width="828"></picture></p>
 
-Final-year BTech CSE (AI/ML) student at GD Goenka University, Gurugram. I build applied AI projects end to end: train or fine-tune the model, put it behind an API, and ship a web app people can actually use.
+Final-year BTech CSE (AI/ML) student at GD Goenka University, Gurugram. I take applied AI projects from model to API to working web app.
 
-- 🔭 **Currently building:** a propaganda-detection platform on a fine-tuned RoBERTa model (final-year project)
-- 🎯 **Looking for:** AI/ML engineering internships and entry-level roles, India or remote
-- 🛠️ **Background:** full-stack development (React, Next.js, FastAPI) alongside machine learning
+**Open to AI/ML engineering internships and entry-level roles, in India or remote.**
 
-## Featured projects
+## Current project
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Propaganda Intelligence](https://github.com/Krishna-3334/propaganda-detector)** | Flags propaganda sentences in a post or article, names the persuasion technique and highlights the fragment | RoBERTa, PyTorch, FastAPI, React, PostgreSQL |
-| **[BioAccess](https://github.com/Krishna-3334/attendance-face-recognition)** | Face-recognition attendance that rejects printed-photo and screen-replay spoofs before matching | ArcFace, SCRFD, MiniFASNet, ONNX Runtime, FastAPI, React |
-| **[AI Fake News Detector](https://github.com/Krishna-3334/ai-fake-news-detector)** · [live](https://fake-news-detector-rho-ten.vercel.app) | Writing-style classifier (98% test accuracy) plus an LLM web fact-check that validates its sources | scikit-learn, Groq LLM, Python |
-| **[AI Interview Simulator](https://github.com/Krishna-3334/ai-interview-simulator)** · [live](https://ai-interview-simulator-blush.vercel.app) | Timed mock interviews for DSA, HR and ML with scored feedback and a study roadmap | Next.js, TypeScript, OpenAI, Zod |
-| **[LumaForge](https://github.com/Krishna-3334/lumaforge-image-enhancement)** | Image enhancement: denoising, CLAHE contrast, dehazing and sharpening with presets | OpenCV, NumPy, FastAPI |
+<p align="center"><a href="https://github.com/Krishna-3334/Propaganda-Detector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-dark.webp"><img src="assets/featured-light.webp" alt="Propaganda Intelligence dashboard showing an analysed post with propaganda sentences underlined and labelled" width="828"></picture></a></p>
 
-## Tech I work with
+**[Propaganda Intelligence](https://github.com/Krishna-3334/Propaganda-Detector)** is my final-year project. Paste a post or article, and a fine-tuned RoBERTa model flags propaganda sentences, names the persuasion technique and highlights the exact fragment.<br>Built with PyTorch, FastAPI, React and PostgreSQL.
 
-**Languages:** Python · TypeScript · JavaScript
+## More projects
 
-**ML / AI:** PyTorch · Hugging Face Transformers · scikit-learn · OpenCV · ONNX Runtime · LLM APIs (OpenAI, Groq)
+<p align="center">
+<a href="https://github.com/Krishna-3334/attendance-face-recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bioaccess-dark.webp"><img src="assets/bioaccess-light.webp" alt="BioAccess: face-recognition attendance that rejects photo and screen spoofs before matching" width="416"></picture></a>
+<a href="https://github.com/Krishna-3334/ai-fake-news-detector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fakenews-dark.webp"><img src="assets/fakenews-light.webp" alt="AI Fake News Detector: writing-style classifier with 98% test accuracy plus an LLM fact-check" width="416"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/Krishna-3334/ai-interview-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/interview-dark.webp"><img src="assets/interview-light.webp" alt="AI Interview Simulator: timed DSA, HR and ML mock interviews with scored answers" width="416"></picture></a>
+<a href="https://github.com/Krishna-3334/lumaforge-image-enhancement"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lumaforge-dark.webp"><img src="assets/lumaforge-light.webp" alt="LumaForge: one-click photo enhancement with OpenCV" width="416"></picture></a>
+</p>
 
-**Web & APIs:** FastAPI · Flask · React · Next.js · Tailwind CSS
+**Try them live:** [Fake News Detector](https://fake-news-detector-rho-ten.vercel.app) · [AI Interview Simulator](https://ai-interview-simulator-blush.vercel.app)
 
-**Tools:** Git · Docker · PostgreSQL · SQLite · Vercel · Google Colab
+## Technical skills
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ml-dark.svg"><img src="assets/stack-ml-light.svg" alt="Machine learning: Python, PyTorch, Transformers, scikit-learn, OpenCV, ONNX Runtime" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-web-dark.svg"><img src="assets/stack-web-light.svg" alt="Web and APIs: TypeScript, JavaScript, React, Next.js, FastAPI, Flask" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-tools-dark.svg"><img src="assets/stack-tools-light.svg" alt="Data and tools: PostgreSQL, SQLite, Docker, Git, Vercel, Google Colab" width="276"></picture>
+</p>
+
+Also: OpenAI and Groq LLM APIs, Tailwind CSS.
