@@ -12,6 +12,7 @@ Final-year BTech CSE (AI/ML) student at GD Goenka University, Gurugram. I take a
 
 ## More projects
 
+<p align="center"><a href="https://github.com/Krishna-3334/zeus-skydrive-module"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skydrive-dark.webp"><img src="assets/skydrive-light.webp" alt="Zeus Skydrive: a macOS assistant that runs typed or spoken commands in your apps and asks before sending, deleting or paying" width="828"></picture></a></p>
 <p align="center">
 <a href="https://github.com/Krishna-3334/attendance-face-recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bioaccess-dark.webp"><img src="assets/bioaccess-light.webp" alt="BioAccess: face-recognition attendance that rejects photo and screen spoofs before matching" width="416"></picture></a>
 <a href="https://github.com/Krishna-3334/ai-fake-news-detector"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fakenews-dark.webp"><img src="assets/fakenews-light.webp" alt="AI Fake News Detector: writing-style classifier with 98% test accuracy plus an LLM fact-check" width="416"></picture></a>
